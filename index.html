@@ -94,12 +94,12 @@
   <div class="bg-tet-crimson text-amber-100 text-xs sm:text-sm py-2.5 px-4 border-b border-amber-500/20">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center">
       <p class="font-medium tracking-wide">
-        🏮 <span class="text-amber-300 font-semibold">MÙA TẾT SUM VẦY:</span> Giảm đến <span class="underline decoration-amber-400 font-bold">15%</span> & Tặng kèm hộp quà ép kim + Thiệp chúc Tết
+        🏮 <span class="text-amber-300 font-semibold">MÙA TẾT 2027 SUM VẦY:</span> Giảm đến <span class="underline decoration-amber-400 font-bold">15%</span> & Tặng kèm hộp quà ép kim + Thiệp chúc Tết
       </p>
       <div class="flex items-center gap-3 text-amber-200/90 text-xs">
         <span>🚚 Freeship toàn quốc đơn từ 1.000.000đ</span>
         <span class="hidden md:inline">|</span>
-        <a href="tel:0393990638_0386435510" class="hidden md:inline font-semibold text-amber-300 hover:underline">Hotline: 0949.888.686</a>
+        <a href="tel:0949888686" class="hidden md:inline font-semibold text-amber-300 hover:underline">Hotline: 0949.888.686</a>
       </div>
     </div>
   </div>
@@ -706,8 +706,31 @@
         </div>
       </div>
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-2">
-        <p>© 2026 Đất Mũi Tinh Hoa – Đặc Sản Năm Căn Cà Mau. Giữ trọn bản sắc quê hương.</p>
+        <p>© 2027 Đất Mũi Tinh Hoa – Đặc Sản Năm Căn Cà Mau. Giữ trọn bản sắc quê hương.</p>
         <p>Cam kết vệ sinh an toàn thực phẩm & nguồn gốc xuất xứ rõ ràng.</p>
+      </div>
+
+      <!-- Banner thương hiệu thiết kế web Dinh Sóc Trăng -->
+      <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-tet-crimson/80 via-stone-900 to-tet-mangrove/80 border border-amber-400/30 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-center md:text-left">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-300 bg-amber-400/15 px-2.5 py-0.5 rounded-full mb-1">
+            Dịch Vụ Thiết Kế Web Bán Hàng Chuyên Nghiệp
+          </span>
+          <p class="text-sm sm:text-base font-bold text-white">
+            Dinh Sóc Trăng – Nhận thiết kế web bán hàng mùa Tết 2027 <span class="text-amber-300 underline decoration-amber-400">giá vài ly cà phê</span>
+          </p>
+          <p class="text-xs text-stone-300 mt-0.5">
+            Giao diện chuẩn đẹp trên điện thoại & máy tính, tối ưu chốt đơn nhanh cho shop đặc sản, quà Tết, thời trang, mỹ phẩm.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+          <a href="https://zalo.me/0393990638" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs sm:text-sm shadow-md transition flex items-center gap-1.5">
+            <span>💬 Zalo: 0393.990.638</span>
+          </a>
+          <a href="https://zalo.me/0386435510" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-extrabold text-xs sm:text-sm shadow-md transition flex items-center gap-1.5">
+            <span>💬 Zalo: 0386.435.510</span>
+          </a>
+        </div>
       </div>
     </div>
   </footer>
@@ -783,517 +806,86 @@
   <!-- ==================== 13. TOAST THÔNG BÁO ==================== -->
   <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
 
+  <!-- ==================== 14. WIDGET ZALO TƯ VẤN THIẾT KẾ WEB (DINH SÓC TRĂNG) ==================== -->
+  <div class="fixed bottom-4 left-4 z-40 max-w-[310px] sm:max-w-xs">
+    <!-- Bảng thông tin mở rộng -->
+    <div id="zalo-service-card" class="hidden mb-3 bg-white rounded-3xl shadow-2xl border-2 border-sky-500/80 overflow-hidden">
+      <div class="bg-gradient-to-r from-sky-600 to-blue-700 text-white px-4 py-3 flex items-center justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-wider font-bold text-sky-100">Zalo Làm Web Bán Hàng</p>
+          <h4 class="font-bold text-sm">Dinh Sóc Trăng • Tết 2027</h4>
+        </div>
+        <button type="button" onclick="toggleZaloCard(false)" class="w-7 h-7 rounded-full bg-white/15 hover:bg-white/25 text-white text-xs font-bold cursor-pointer" aria-label="Đóng khung tư vấn Zalo">✕</button>
+      </div>
+      <div class="p-4 space-y-3 text-xs text-stone-700">
+        <p class="leading-relaxed font-medium">
+          Nhận thiết kế <strong class="text-tet-red">web bán hàng mùa Tết 2027</strong> giao diện chuyên nghiệp, chuẩn di động với <strong class="text-sky-700">giá chỉ vài ly cà phê</strong>!
+        </p>
+        <div class="space-y-2">
+          <a href="https://zalo.me/0393990638" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold flex items-center justify-between transition">
+            <span>💬 Nhắn Zalo 1: 0393.990.638</span>
+            <span>→</span>
+          </a>
+          <a href="https://zalo.me/0386435510" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold flex items-center justify-between transition">
+            <span>💬 Nhắn Zalo 2: 0386.435.510</span>
+            <span>→</span>
+          </a>
+          <button type="button" onclick="copyZaloNumbers()" class="w-full py-2 px-3 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-300 text-stone-800 font-semibold transition cursor-pointer">
+            📋 Sao chép SĐT: 0393990638 / 0386435510
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nút nổi Zalo -->
+    <button type="button" onclick="toggleZaloCard()" class="group flex items-center gap-2.5 bg-gradient-to-r from-sky-600 to-blue-700 hover:from-sky-500 hover:to-blue-600 text-white pl-3 pr-4 py-2.5 rounded-full shadow-xl border border-white/30 transition cursor-pointer">
+      <span class="relative flex h-8 w-8 items-center justify-center rounded-full bg-white text-sky-600 font-extrabold text-xs shadow-xs">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-200 opacity-60"></span>
+        <span class="relative">Zalo</span>
+      </span>
+      <span class="text-left leading-tight">
+        <span class="block text-[11px] font-extrabold tracking-wide">Dinh Sóc Trăng</span>
+        <span class="block text-[10px] text-sky-100">Làm web Tết 2027 giá vài ly cà phê</span>
+      </span>
+    </button>
+  </div>
+
   <!-- ==================== JAVASCRIPT XỬ LÝ TƯƠNG TÁC ==================== -->
   <script>
-    // Dữ liệu đặc sản Năm Căn - Cà Mau chuẩn gốc
-    const PRODUCTS = [
-      {
-        id: 'tom-dat-kho',
-        name: 'Tôm Đất Khô Thiên Nhiên Năm Căn',
-        category: 'tom-banh',
-        origin: 'Vùng Rừng Đước Năm Căn',
-        badge: 'Bán Chạy #1',
-        image: 'https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/991B1B/FDE68A?text=Tom+Dat+Kho+Nam+Can',
-        shortDesc: 'Tôm đất sống tự nhiên dưới tán rừng đước, luộc vừa chín tới và phơi đủ 3 nắng giòn ngọt.',
-        tastingNote: 'Thịt tôm săn chắc, vị ngọt thanh tự nhiên, màu đỏ au đẹp mắt không phẩm màu. Rất hợp trộn củ kiệu tôm khô ngày Tết hoặc nấu canh.',
-        variants: [
-          { label: 'Túi 500g (Loại 1)', price: 680000, oldPrice: 780000 },
-          { label: 'Hộp Quà 1kg (Đại)', price: 1320000, oldPrice: 1520000 }
-        ]
-      },
-      {
-        id: 'cua-gach-son',
-        name: 'Cua Gạch Son Năm Căn Cà Mau',
-        category: 'cua-bien',
-        origin: 'Cửa Biển Rạch Gốc',
-        badge: 'Tươi Sống Mỗi Ngày',
-        image: 'https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/7F1D1D/FDE68A?text=Cua+Gach+Son+Nam+Can',
-        shortDesc: 'Cua cái gạch son đầy ắp, béo bùi thơm ngậy. Dây trói siêu nhẹ, cam kết bao ăn từng con.',
-        tastingNote: 'Cua Năm Căn nổi tiếng toàn quốc nhờ độ chắc thịt và gạch son đỏ au béo ngậy. Tặng kèm muối tiêu chanh ớt xanh Cà Mau.',
-        variants: [
-          { label: '1kg (3–4 con/kg)', price: 650000, oldPrice: 750000 },
-          { label: '1kg Size Đại (2–3 con)', price: 790000, oldPrice: 890000 }
-        ]
-      },
-      {
-        id: 'banh-phong-tom',
-        name: 'Bánh Phồng Tôm Vuông Năm Căn',
-        category: 'tom-banh',
-        origin: 'Làng Nghề Hàng Vịnh',
-        badge: '65% Tôm Tươi',
-        image: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/B45309/FFFFFF?text=Banh+Phong+Tom+Nam+Can',
-        shortDesc: 'Làm thủ công từ tôm đất tươi xay nhuyễn, trứng vịt đồng và bột năng. Chiên lên phồng giòn tan.',
-        tastingNote: 'Mỗi miếng bánh dày dặn, đậm đà hương vị tôm đất hòa quyện tiêu sọ thơm nồng. Món khai vị không thể thiếu trên bàn tiệc Tết.',
-        variants: [
-          { label: 'Hộp 500g', price: 145000, oldPrice: 175000 },
-          { label: 'Combo 2 Hộp (1kg)', price: 275000, oldPrice: 340000 }
-        ]
-      },
-      {
-        id: 'kho-muc-cau',
-        name: 'Khô Mực Câu Rạch Gốc Loại 1',
-        category: 'kho-hai-san',
-        origin: 'Biển Rạch Gốc - Cà Mau',
-        badge: 'Phấn Trắng Dày Mình',
-        image: 'https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/7F1D1D/FDE68A?text=Kho+Muc+Cau+Rach+Goc',
-        shortDesc: 'Mực ống câu đêm xẻ phơi ngay trên ghe, thân thẳng dày mình, phủ lớp phấn trắng tự nhiên.',
-        tastingNote: 'Nướng than hoa hoặc cồn 90 độ mực nở bông, xé tơi ngọt dịu, chấm tương ớt Bắc hoặc muối ớt xanh là chuẩn bài nhâm nhi ngày Xuân.',
-        variants: [
-          { label: 'Túi 500g (6–8 con)', price: 640000, oldPrice: 720000 },
-          { label: 'Túi 1kg (12–15 con)', price: 1250000, oldPrice: 1420000 }
-        ]
-      },
-      {
-        id: 'kho-ca-sac-boi',
-        name: 'Khô Cá Sặc Rằn Bổi U Minh',
-        category: 'kho-hai-san',
-        origin: 'Vùng Đệm U Minh Hạ',
-        badge: 'Đặc Sản Trứ Danh',
-        image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/064E3B/FDE68A?text=Kho+Ca+Sac+Boi+U+Minh',
-        shortDesc: 'Cá sặc bổi đồng to bản, ướp muối vừa ăn phơi 3 nắng giòn. Nướng lên thơm nức mũi.',
-        tastingNote: 'Xé nhỏ trộn gỏi xoài xanh hoặc gỏi sầu đâu, lá cóc non là món giải ngán tuyệt vời sau những bữa thịt kho bánh tét ngày Tết.',
-        variants: [
-          { label: 'Túi 500g (5–6 con)', price: 240000, oldPrice: 280000 },
-          { label: 'Túi 1kg (10–12 con)', price: 460000, oldPrice: 540000 }
-        ]
-      },
-      {
-        id: 'cua-thit-y7',
-        name: 'Cua Thịt Năm Căn Size Đại (Y7)',
-        category: 'cua-bien',
-        origin: 'Đầm Thị Tường - Năm Căn',
-        badge: 'Chắc Nịch Từng Càng',
-        image: 'https://images.unsplash.com/photo-1553659971-f01207815844?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/991B1B/FFFFFF?text=Cua+Thit+Nam+Can+Y7',
-        shortDesc: 'Cua đực Y7 càng to khỏe, thịt trắng muốt ngọt đậm đà. Chế biến hấp bia, rang me hay lẩu cua đều ngon.',
-        tastingNote: 'Tuyển chọn từng con cua khỏe mạnh sống tự nhiên trong vuông tôm rừng đước, bao chắc thịt 100%.',
-        variants: [
-          { label: '1kg (2–3 con đại)', price: 540000, oldPrice: 620000 },
-          { label: '2kg (4–6 con đại)', price: 1050000, oldPrice: 1220000 }
-        ]
-      },
-      {
-        id: 'tom-su-kho',
-        name: 'Tôm Sú Khô Nguyên Vỏ Năm Căn',
-        category: 'tom-banh',
-        origin: 'Xã Đất Mới - Năm Căn',
-        badge: 'Quà Biếu Độc Đáo',
-        image: 'https://images.unsplash.com/photo-1625943553852-781c6dd46faa?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/B45309/FDE68A?text=Tom+Su+Kho+Nguyen+Vo',
-        shortDesc: 'Tôm sú vuông size lớn phơi nguyên vỏ giữ trọn độ ngọt và hương thơm đặc trưng của biển.',
-        tastingNote: 'Khi ăn chỉ cần bóc nhẹ lớp vỏ giòn rụm bên ngoài là lộ ra phần thịt tôm sú đỏ hồng dai ngọt bên trong.',
-        variants: [
-          { label: 'Hộp 500g', price: 520000, oldPrice: 600000 },
-          { label: 'Hộp 1kg', price: 990000, oldPrice: 1150000 }
-        ]
-      },
-      {
-        id: 'kho-ca-duoi-duong',
-        name: 'Khô Cá Đuối Đen Ép Dẻo Cà Mau',
-        category: 'kho-hai-san',
-        origin: 'Cửa Biển Sông Đốc',
-        badge: 'Mồi Bén Ngày Xuân',
-        image: 'https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?auto=format&fit=crop&w=700&q=80',
-        fallback: 'https://placehold.co/600x450/7F1D1D/FDE68A?text=Kho+Ca+Duoi+Ca+Mau',
-        shortDesc: 'Cá đuối tươi làm sạch, tẩm gia vị nhẹ và phơi nắng tự nhiên cho độ dẻo thơm vừa phải.',
-        tastingNote: 'Nướng lửa nhỏ cho dậy mùi thơm, đập mềm xé sợi chấm mắm me chua ngọt cực kỳ bắt vị.',
-        variants: [
-          { label: 'Túi 500g', price: 260000, oldPrice: 310000 },
-          { label: 'Túi 1kg', price: 495000, oldPrice: 590000 }
-        ]
-      }
-    ];
-
-    // Trạng thái ứng dụng
-    let selectedVariants = {}; // { productId: variantIndex }
-    let cart = [
-      // Khởi tạo sẵn 1 món đặc trưng để khách dễ hình dung trải nghiệm giỏ hàng
-      {
-        key: 'tom-dat-kho-0',
-        name: 'Tôm Đất Khô Thiên Nhiên Năm Căn (Túi 500g (Loại 1))',
-        price: 680000,
-        qty: 1
-      }
-    ];
-
-    // Định dạng tiền VNĐ
-    function formatVND(amount) {
-      return amount.toLocaleString('vi-VN') + 'đ';
-    }
-
-    // Hiển thị Toast thông báo (thay thế alert)
-    function showToast(message) {
-      const container = document.getElementById('toast-container');
-      const toast = document.createElement('div');
-      toast.className = 'pointer-events-auto bg-tet-mangrove text-white border border-amber-300/50 px-4 py-3 rounded-2xl shadow-xl text-sm font-medium flex items-center gap-2.5 transform transition-all duration-300 translate-y-2 opacity-0';
-      toast.innerHTML = `<span class="text-amber-300 text-base">🏮</span><span>${message}</span>`;
-      container.appendChild(toast);
-
-      requestAnimationFrame(() => {
-        toast.classList.remove('translate-y-2', 'opacity-0');
-      });
-
-      setTimeout(() => {
-        toast.classList.add('opacity-0', 'translate-y-2');
-        setTimeout(() => toast.remove(), 300);
-      }, 2800);
-    }
-
-    // Render lưới sản phẩm
-    function renderProducts(filterCat = 'all') {
-      const grid = document.getElementById('product-grid');
-      const filtered = filterCat === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.category === filterCat);
-
-      grid.innerHTML = filtered.map(product => {
-        const vIdx = selectedVariants[product.id] ?? 0;
-        const variant = product.variants[vIdx];
-        const discountPct = Math.round(((variant.oldPrice - variant.price) / variant.oldPrice) * 100);
-
-        return `
-          <article class="bg-white rounded-3xl border border-amber-900/10 overflow-hidden shadow-sm hover:shadow-lacquer transition-all duration-300 flex flex-col justify-between group">
-            <div>
-              <!-- Hình ảnh sản phẩm -->
-              <div class="relative h-52 overflow-hidden bg-stone-100">
-                <img
-                  src="${product.image}"
-                  onerror="this.onerror=null;this.src='${product.fallback}';"
-                  alt="${product.name}"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <span class="absolute top-3 left-3 bg-tet-red text-amber-200 text-[11px] font-bold px-3 py-1 rounded-full shadow">
-                  ${product.badge}
-                </span>
-                <span class="absolute top-3 right-3 bg-amber-400 text-stone-950 text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow">
-                  -${discountPct}%
-                </span>
-                <button onclick="openProductModal('${product.id}')" class="absolute bottom-3 right-3 bg-white/95 hover:bg-white text-stone-800 text-xs font-bold px-3 py-1.5 rounded-xl shadow cursor-pointer transition">
-                  Chi tiết
-                </button>
-              </div>
-
-              <!-- Nội dung sản phẩm -->
-              <div class="p-5 pb-3">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-tet-mangrove">📍 ${product.origin}</p>
-                <h3 onclick="openProductModal('${product.id}')" class="font-serif font-bold text-lg text-stone-900 mt-1 hover:text-tet-red cursor-pointer transition line-clamp-2">
-                  ${product.name}
-                </h3>
-                <p class="text-xs text-stone-600 mt-2 line-clamp-2 leading-relaxed">
-                  ${product.shortDesc}
-                </p>
-
-                <!-- Chọn quy cách / trọng lượng -->
-                <div class="mt-4">
-                  <span class="block text-[11px] font-semibold text-stone-500 mb-1.5">Chọn quy cách đóng gói:</span>
-                  <div class="flex flex-wrap gap-1.5">
-                    ${product.variants.map((v, idx) => `
-                      <button
-                        type="button"
-                        onclick="selectVariant('${product.id}', ${idx}, '${filterCat}')"
-                        class="px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${idx === vIdx ? 'bg-amber-50 border-tet-red text-tet-red font-bold' : 'bg-stone-50 border-stone-200 text-stone-600 hover:border-stone-300'}"
-                      >
-                        ${v.label}
-                      </button>
-                    `).join('')}
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Giá & Nút thêm giỏ -->
-            <div class="p-5 pt-3 border-t border-stone-100 mt-2">
-              <div class="flex items-baseline justify-between mb-3">
-                <div>
-                  <span class="text-xs line-through text-stone-400 block">${formatVND(variant.oldPrice)}</span>
-                  <span class="text-xl font-extrabold text-tet-red">${formatVND(variant.price)}</span>
-                </div>
-                <span class="text-[11px] text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded-lg">Sẵn hàng Tết</span>
-              </div>
-              <button
-                type="button"
-                onclick="addProductToCart('${product.id}')"
-                class="w-full py-3 rounded-2xl bg-tet-crimson hover:bg-tet-red text-white font-bold text-sm transition shadow-sm flex items-center justify-center gap-2 cursor-pointer"
-              >
-                <span>+ Thêm Vào Giỏ Quà</span>
-              </button>
-            </div>
-          </article>
-        `;
-      }).join('');
-    }
-
-    // Đổi biến thể trọng lượng
-    function selectVariant(productId, variantIdx, currentCat) {
-      selectedVariants[productId] = variantIdx;
-      renderProducts(currentCat);
-    }
-
-    // Thêm sản phẩm đơn lẻ vào giỏ
-    function addProductToCart(productId) {
-      const product = PRODUCTS.find(p => p.id === productId);
-      if (!product) return;
-      const vIdx = selectedVariants[productId] ?? 0;
-      const variant = product.variants[vIdx];
-      const key = `${product.id}-${vIdx}`;
-      const fullName = `${product.name} (${variant.label})`;
-
-      const existing = cart.find(item => item.key === key);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({ key, name: fullName, price: variant.price, qty: 1 });
-      }
-
-      updateCartUI();
-      showToast(`Đã thêm "${product.name}" vào giỏ quà Tết!`);
-    }
-
-    // Thêm Combo Quà Tết vào giỏ
-    function addComboToCart(comboId, comboName, price) {
-      const existing = cart.find(item => item.key === comboId);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({ key: comboId, name: comboName, price: price, qty: 1 });
-      }
-      updateCartUI();
-      toggleCartDrawer(true);
-      showToast(`Đã thêm "${comboName}" vào giỏ quà!`);
-    }
-
-    // Thay đổi số lượng trong giỏ
-    function changeCartQty(key, delta) {
-      const idx = cart.findIndex(i => i.key === key);
-      if (idx === -1) return;
-      cart[idx].qty += delta;
-      if (cart[idx].qty <= 0) {
-        cart.splice(idx, 1);
-      }
-      updateCartUI();
-    }
-
-    // Cập nhật toàn bộ giao diện giỏ hàng & checkout
-    function updateCartUI() {
-      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
-      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-      const freeShipThreshold = 1000000;
-      const shippingFee = subtotal === 0 ? 0 : (subtotal >= freeShipThreshold ? 0 : 35000);
-      const grandTotal = subtotal + shippingFee;
-
-      // Badge header
-      document.getElementById('header-cart-count').textContent = totalItems;
-      document.getElementById('drawer-subtotal').textContent = formatVND(subtotal);
-
-      // Thanh tiến độ Freeship
-      const freeshipText = document.getElementById('freeship-text');
-      const freeshipBar = document.getElementById('freeship-bar');
-      if (subtotal >= freeShipThreshold) {
-        freeshipText.innerHTML = '🎉 Chúc mừng! Đơn hàng của bạn được <span class="underline font-extrabold">MIỄN PHÍ VẬN CHUYỂN</span>';
-        freeshipBar.style.width = '100%';
-      } else {
-        const remaining = freeShipThreshold - subtotal;
-        const pct = Math.min(100, Math.round((subtotal / freeShipThreshold) * 100));
-        freeshipText.textContent = `Mua thêm ${formatVND(remaining)} để được MIỄN PHÍ VẬN CHUYỂN`;
-        freeshipBar.style.width = `${pct}%`;
-      }
-
-      // Danh sách trong Drawer
-      const container = document.getElementById('cart-items-container');
-      if (cart.length === 0) {
-        container.innerHTML = `
-          <div class="text-center py-12 text-stone-500">
-            <p class="text-4xl mb-3">🧧</p>
-            <p class="font-semibold text-stone-700">Giỏ quà Tết đang trống</p>
-            <p class="text-xs mt-1">Hãy chọn vài món đặc sản Năm Căn để đãi khách ngày Xuân nhé!</p>
-          </div>
-        `;
-      } else {
-        container.innerHTML = cart.map(item => `
-          <div class="bg-white p-3.5 rounded-2xl border border-stone-200 flex items-center justify-between gap-3">
-            <div class="flex-1 min-w-0">
-              <h4 class="font-bold text-sm text-stone-900 leading-snug">${item.name}</h4>
-              <p class="text-xs font-bold text-tet-red mt-1">${formatVND(item.price)}</p>
-            </div>
-            <div class="flex items-center gap-2 shrink-0">
-              <button onclick="changeCartQty('${item.key}', -1)" class="w-7 h-7 rounded-lg bg-stone-100 hover:bg-stone-200 font-bold text-stone-700 cursor-pointer">-</button>
-              <span class="text-sm font-bold w-5 text-center">${item.qty}</span>
-              <button onclick="changeCartQty('${item.key}', 1)" class="w-7 h-7 rounded-lg bg-stone-100 hover:bg-stone-200 font-bold text-stone-700 cursor-pointer">+</button>
-            </div>
-          </div>
-        `).join('');
-      }
-
-      // Tóm tắt ở Form Checkout
-      const summaryList = document.getElementById('checkout-summary-list');
-      if (cart.length === 0) {
-        summaryList.innerHTML = `<p class="text-xs text-amber-200/75 italic">Chưa có sản phẩm nào trong giỏ. Vui lòng chọn sản phẩm phía trên.</p>`;
-      } else {
-        summaryList.innerHTML = cart.map(item => `
-          <div class="flex items-start justify-between gap-2 text-xs text-amber-50">
-            <span>• ${item.name} <strong class="text-amber-300">x${item.qty}</strong></span>
-            <span class="font-semibold shrink-0">${formatVND(item.price * item.qty)}</span>
-          </div>
-        `).join('');
-      }
-
-      document.getElementById('checkout-shipping').textContent = subtotal === 0 ? '0đ' : (shippingFee === 0 ? 'Miễn phí (0đ)' : formatVND(shippingFee));
-      document.getElementById('checkout-total').textContent = formatVND(grandTotal);
-    }
-
-    // Mở/đóng Cart Drawer
-    function toggleCartDrawer(open) {
-      const backdrop = document.getElementById('cart-backdrop');
-      const drawer = document.getElementById('cart-drawer');
-      if (open) {
-        backdrop.classList.remove('hidden');
-        requestAnimationFrame(() => drawer.classList.remove('translate-x-full'));
-      } else {
-        drawer.classList.add('translate-x-full');
-        setTimeout(() => backdrop.classList.add('hidden'), 280);
-      }
-    }
-
-    // Chuyển từ giỏ hàng xuống form đặt hàng
-    function proceedToCheckout() {
-      toggleCartDrawer(false);
-      document.getElementById('dat-hang').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    // Modal chi tiết sản phẩm
-    function openProductModal(productId) {
-      const product = PRODUCTS.find(p => p.id === productId);
-      if (!product) return;
-      const vIdx = selectedVariants[product.id] ?? 0;
-      const variant = product.variants[vIdx];
-
-      const modal = document.getElementById('product-modal');
-      const content = document.getElementById('product-modal-content');
-
-      content.innerHTML = `
-        <div class="grid grid-cols-1 sm:grid-cols-12">
-          <div class="sm:col-span-5 h-60 sm:h-auto bg-stone-100">
-            <img src="${product.image}" onerror="this.onerror=null;this.src='${product.fallback}';" alt="${product.name}" class="w-full h-full object-cover" />
-          </div>
-          <div class="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-tet-mangrove">📍 ${product.origin}</span>
-                <button onclick="closeProductModal()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold cursor-pointer">✕</button>
-              </div>
-              <h3 class="font-serif text-2xl font-bold text-stone-900 mt-2">${product.name}</h3>
-              <p class="text-sm text-stone-600 mt-3 leading-relaxed">${product.shortDesc}</p>
-
-              <div class="mt-4 p-3.5 rounded-2xl bg-amber-50 border border-amber-200/80">
-                <p class="text-xs font-bold text-tet-crimson uppercase tracking-wider mb-1">🍽️ Hương vị & Cách thưởng thức:</p>
-                <p class="text-xs text-stone-700 leading-relaxed">${product.tastingNote}</p>
-              </div>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-stone-200 flex items-center justify-between gap-4">
-              <div>
-                <span class="text-xs text-stone-500 block">${variant.label}</span>
-                <span class="text-2xl font-extrabold text-tet-red">${formatVND(variant.price)}</span>
-              </div>
-              <button onclick="addProductToCart('${product.id}'); closeProductModal();" class="gold-btn text-stone-950 font-extrabold text-sm px-6 py-3.5 rounded-2xl shadow-md cursor-pointer">
-                + Thêm Vào Giỏ Quà
-              </button>
-            </div>
-          </div>
-        </div>
-      `;
-
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closeProductModal() {
-      const modal = document.getElementById('product-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    // Xử lý submit form đặt hàng
-    document.getElementById('order-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-      if (cart.length === 0) {
-        showToast('Vui lòng chọn ít nhất 1 đặc sản vào giỏ trước khi đặt hàng!');
-        document.getElementById('san-pham').scrollIntoView({ behavior: 'smooth' });
-        return;
-      }
-
-      const name = document.getElementById('cus-name').value.trim();
-      const phone = document.getElementById('cus-phone').value.trim();
-      const address = document.getElementById('cus-address').value.trim();
-      const deliveryTime = document.getElementById('cus-delivery-time').value;
-      const totalText = document.getElementById('checkout-total').textContent;
-      const orderCode = 'CM' + Math.floor(100000 + Math.random() * 900000);
-
-      document.getElementById('success-order-receipt').innerHTML = `
-        <p><strong>Mã đơn hàng:</strong> <span class="text-tet-red font-bold">#${orderCode}</span></p>
-        <p><strong>Khách hàng:</strong> ${name} – ${phone}</p>
-        <p><strong>Địa chỉ:</strong> ${address}</p>
-        <p><strong>Lịch giao:</strong> ${deliveryTime}</p>
-        <p><strong>Tổng thanh toán:</strong> <span class="font-bold text-tet-crimson">${totalText}</span></p>
-      `;
-
-      const modal = document.getElementById('success-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-
-      // Reset giỏ hàng & form sau khi đặt thành công
-      cart = [];
-      updateCartUI();
-      this.reset();
-    });
-
-    function closeSuccessModal() {
-      const modal = document.getElementById('success-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    // Lọc danh mục sản phẩm
-    document.querySelectorAll('.cat-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.cat-btn').forEach(b => {
-          b.classList.remove('bg-tet-red', 'text-white', 'shadow-sm', 'font-bold');
-          b.classList.add('bg-white', 'border', 'border-stone-200', 'text-stone-700', 'font-semibold');
-        });
-        btn.classList.add('bg-tet-red', 'text-white', 'shadow-sm', 'font-bold');
-        btn.classList.remove('bg-white', 'border', 'border-stone-200', 'text-stone-700', 'font-semibold');
-
-        renderProducts(btn.dataset.cat);
-      });
-    });
-
-    // Bộ đếm ngược thời gian thực
-    function startCountdown() {
-      let totalSeconds = (14 * 86400) + (9 * 3600) + (42 * 60) + 18;
-      setInterval(() => {
-        if (totalSeconds <= 0) return;
-        totalSeconds--;
-        const days = Math.floor(totalSeconds / 86400);
-        const hours = Math.floor((totalSeconds % 86400) / 3600);
-        const mins = Math.floor((totalSeconds % 3600) / 60);
-        const secs = totalSeconds % 60;
-
-        document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
-        document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
-        document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
-        document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
-      }, 1000);
-    }
-
+// ... existing code ... -->
     // Khởi chạy trang
     window.addEventListener('DOMContentLoaded', () => {
       renderProducts('all');
       updateCartUI();
       startCountdown();
     });
+
+    // Bật/tắt thẻ tư vấn Zalo Dinh Sóc Trăng
+    function toggleZaloCard(forceState) {
+      const card = document.getElementById('zalo-service-card');
+      if (!card) return;
+      if (typeof forceState === 'boolean') {
+        card.classList.toggle('hidden', !forceState);
+      } else {
+        card.classList.toggle('hidden');
+      }
+    }
+
+    // Sao chép nhanh 2 số Zalo vào bộ nhớ tạm
+    function copyZaloNumbers() {
+      const textToCopy = '0393990638 - 0386435510';
+      const tempInput = document.createElement('textarea');
+      tempInput.value = textToCopy;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Đã sao chép Zalo Dinh Sóc Trăng: ' + textToCopy);
+      } catch (err) {
+        showToast('Zalo Dinh Sóc Trăng: ' + textToCopy);
+      }
+      document.body.removeChild(tempInput);
+    }
   </script>
 </body>
 </html>
